@@ -21,8 +21,6 @@ This space reflects my journey of learning core programming and building a stron
 ## 🛠️ Tech Stack (2026)
 
 **Languages**
-- ☕ Java — core concepts & OOP  
-- 🔵 C — programming fundamentals  
 - 🧩 Kotlin — learning (Android-focused)  
 - 🐍 Python — basics  
 
