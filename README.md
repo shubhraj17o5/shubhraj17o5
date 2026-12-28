@@ -1,30 +1,30 @@
 # 👋 Hi, I'm Shubh  
 
-🎓 BCA Undergraduate | 💻 Programming Fundamentals | 🚀 Learning in Public  
+🎓 BCA Undergraduate | 💻 Core Engineering & Android | 🚀 Building in Public  
 
 Welcome to my GitHub.  
-This space reflects my journey of learning core programming and building a strong technical base.
+This space documents my work in core programming, Android development, and building functional software from the ground up.
 
 ---
 
 ## 🧠 About Me  
 
 - 🎓 Undergraduate student (BCA)  
-- 💡 Focused on understanding how programming actually works  
-- 🛠️ Learning by writing, breaking, and fixing code  
-- 🌱 Prioritizing fundamentals over shortcuts  
+- 💡 Focused on understanding how systems actually work under the hood  
+- 🛠️ Learning by building, breaking, debugging, and shipping  
+- 🌱 Prioritizing consistency and depth over hype  
 
-> 2026 is about clarity, consistency, and clean foundations.
+> 2027 is focused on depth, consistency, and shipped projects.
 
 ---
 
-## 🛠️ Tech Stack (2026)
+## 🛠️ Tech Stack (2027)
 
 **Languages**
-- 🧩 Kotlin — learning (Android-focused)  
-- 🐍 Python — basics  
+- 🧩 Kotlin — Android development  
+- 🐍 Python — scripting & problem solving  
 
-**Tools**
+**Tools & Platforms**
 - Git & GitHub  
 - Linux (basics)  
 - IntelliJ IDEA / VS Code  
@@ -33,21 +33,23 @@ This space reflects my journey of learning core programming and building a stron
 
 ## 📂 What You’ll Find Here
 
-- 📘 Core programming practice  
-- 🧪 Small experiments & mini-projects  
-- 📓 Notes and reference implementations  
+- 📘 Core programming & DSA practice  
+- 📱 Android experiments & mini-apps  
+- 🧪 Small projects solving real problems  
+- 📓 Notes, logs, and reference implementations  
 - 🚧 Work-in-progress repositories  
 
 This GitHub is a learning log, not a highlight reel.
 
 ---
 
-## 🎯 2026 Goals
+## 🎯 2027 Focus
 
-- ✅ Build strong programming fundamentals  
-- ✅ Become confident in Java  
-- 🔄 Learn Kotlin for Android development  
-- 🧱 Create small but meaningful projects  
+- 📱 Shipping small, complete Android apps with Kotlin  
+- 🧠 Consistency in problem solving and data structures  
+- 🧹 Writing clean, documented, and maintainable code  
+- 📓 Documenting real learnings instead of passively consuming tutorials  
+- 🧱 Building projects end-to-end—from idea to working repository  
 
 ---
 
@@ -55,12 +57,12 @@ This GitHub is a learning log, not a highlight reel.
 
 - Understand the “why” before the “how”  
 - Write code for humans first  
-- Progress > perfection  
+- Shipped progress > endless planning  
 
 ---
 
-### ⚡ 2026 Reminder  
-> *“Strong foundations outlast trends.”*
+### ⚡ 2027 Reminder  
+> *“Consistency compounds. Strong foundations outlast trends.”*
 
 Thanks for stopping by.  
 Let’s keep building. 🚀
